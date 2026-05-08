@@ -1,0 +1,5 @@
+{
+  "name": "QuantumShield",
+  "description": "Post-Quantum Secured Land Registry using CRYSTALS-Dilithium signatures and blockchain ledger.",
+  "requestFramePermissions": []
+}
